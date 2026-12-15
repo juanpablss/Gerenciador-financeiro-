@@ -1,0 +1,5 @@
+# Arquivos e pastas gerados pelo Dart
+.dart_tool/
+.packages
+build/
+
